@@ -19,7 +19,7 @@ jobs:
       - name: Write config
         run: |
           cat > site/config.js <<EOF
-          window.ODD_CONFIG = { SUPABASE_URL: "${{ vars.SUPABASE_URL }}", SUPABASE_ANON_KEY: "${{ vars.SUPABASE_ANON_KEY }}" };
+          window.ODD_CONFIG = { SUPABASE_URL: "${{ vars.SUPABASE_URL }}", SUPABASE_ANON_KEY: "${{ vars.SUPABASE_ANON_KEY }}", NOTIFY_URL: "${{ vars.NOTIFY_URL }}", NOTIFY_TOKEN: "${{ vars.NOTIFY_TOKEN }}" };
           EOF
       - uses: actions/upload-pages-artifact@v3
         with:
